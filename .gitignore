@@ -1,0 +1,23 @@
+# Credentials
+.env
+credentials.yml
+*.key
+
+# Vector databases — rebuild by running 01_product_expert_rag.py
+data/data-rag-product-information/*.db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
