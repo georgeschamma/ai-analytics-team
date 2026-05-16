@@ -174,9 +174,9 @@ for msg in st.session_state.messages:
         if "table_idx" in msg:
             st.dataframe(st.session_state.tables[msg["table_idx"]])
 
-question = st.session_state.pop("pending_question", None) or st.chat_input(
-    "Ask the analytics team..."
-)
+pending = st.session_state.pop("pending_question", None)
+typed = st.chat_input("Ask the analytics team...")
+question = pending or typed
 
 if question:
     st.session_state.messages.append({"role": "user", "content": question})
